@@ -39,7 +39,7 @@ ktfmt = "0.28.0"
 # ordinary care: after moving this ref, check `preview.coo.ee/status.json` for this catalog's
 # `degradation` once the regenerated bundle is live. A dead lane is invisible from here — the baked
 # PNGs keep serving and only knob/theme/device edits break.
-compose-multiplatform = "1.12.2"
+compose-multiplatform = "1.13.0"
 # `androidx.annotation.Sampled`, which every vendored AndroidX sample carries. Annotation-only and
 # multiplatform, so it resolves on the desktop JVM target `:samples-catalog` builds for.
 androidx-annotation = "1.11.0"
@@ -65,7 +65,7 @@ kotlinx-coroutines = "1.11.0"
 # The kit publishes that ring as its `Focus indicator` utility and Compose had
 # nothing to draw it with before, which is why the catalog's focused stickers
 # could only ever show the state layer. See `CatalogFocus.kt` and issue #148.
-compose-multiplatform-material3 = "1.12.0-alpha03"
+compose-multiplatform-material3 = "1.13.0"
 # The extended Material icon set is frozen at 1.7.3 upstream (Google stopped
 # shipping new releases of it); it is pure icon `ImageVector` definitions, so it
 # resolves cleanly alongside the 1.12 line. Only `material-icons-core` — which
