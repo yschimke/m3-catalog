@@ -98,7 +98,7 @@ class KitCornerRadiusTest {
         kitDp = 28f,
         size = Size(328f, 520f),
         shape = AlertDialogDefaults.shape,
-      )
+      ),
     )
     add(
       KitCorner(
@@ -106,7 +106,7 @@ class KitCornerRadiusTest {
         kitDp = 28f,
         size = Size(264f, 243f),
         shape = AlertDialogDefaults.shape,
-      )
+      ),
     )
     // Reported 24 against the kit's 32; the floating toolbar's own container shape is 32.
     add(
@@ -115,7 +115,7 @@ class KitCornerRadiusTest {
         kitDp = 32f,
         size = Size(168f, 64f),
         shape = FloatingToolbarDefaults.ContainerShape,
-      )
+      ),
     )
     add(
       KitCorner(
@@ -123,7 +123,7 @@ class KitCornerRadiusTest {
         kitDp = 32f,
         size = Size(64f, 168f),
         shape = FloatingToolbarDefaults.ContainerShape,
-      )
+      ),
     )
   }
 

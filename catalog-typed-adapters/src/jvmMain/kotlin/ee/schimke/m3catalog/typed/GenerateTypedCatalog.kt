@@ -91,13 +91,13 @@ fun main(args: Array<String>) {
                     "kotlin.String" ->
                       ScreenValue.Text(
                         if (parameter.name == "text" || parameter.name == "value") "Typed M3"
-                        else ""
+                        else "",
                       )
                     "kotlin.Float" -> ScreenValue.Fractional32(1f)
                     else -> ScreenValue.Whole(1)
                   }
               }
-              .toTypedArray()
+              .toTypedArray(),
           )
         else emptyMap()
       val result =
@@ -114,7 +114,7 @@ fun main(args: Array<String>) {
                     .associate {
                       it.name to
                         listOf(
-                          ScreenNode(textRecord, mapOf("text" to ScreenValue.Text("Slot content")))
+                          ScreenNode(textRecord, mapOf("text" to ScreenValue.Text("Slot content"))),
                         )
                     }
                 else emptyMap(),
@@ -148,7 +148,7 @@ fun main(args: Array<String>) {
             component.canonicalId,
             arguments =
               mapOf(
-                property to ScreenValue.StateRead("selection", requireNotNull(parameter.typeFqn))
+                property to ScreenValue.StateRead("selection", requireNotNull(parameter.typeFqn)),
               ),
           ),
           state = listOf(ScreenState("selection", requireNotNull(parameter.typeFqn), initial)),
@@ -212,7 +212,7 @@ fun main(args: Array<String>) {
             JsonArray(
               (referenced - covered - builtinCovered - foundationAdapterIds)
                 .sorted()
-                .map(::JsonPrimitive)
+                .map(::JsonPrimitive),
             ),
           )
         }
@@ -239,7 +239,7 @@ fun main(args: Array<String>) {
     put(
       "compatibilityChanges",
       JsonObject(
-        compatibilityChanges.mapValues { (_, fields) -> JsonArray(fields.map(::JsonPrimitive)) }
+        compatibilityChanges.mapValues { (_, fields) -> JsonArray(fields.map(::JsonPrimitive)) },
       ),
     )
     put("unverifiedGates", JsonArray(unverified.map(::JsonPrimitive)))
@@ -263,6 +263,6 @@ fun main(args: Array<String>) {
     "package ee.schimke.m3catalog.typed\n\ninternal const val typedM3RecordsJson = \"$encoded\"\n",
   )
   println(
-    "Typed catalog pair: $output; cutover blocked by ${remaining.size} remaining declarations and compatibility gates."
+    "Typed catalog pair: $output; cutover blocked by ${remaining.size} remaining declarations and compatibility gates.",
   )
 }

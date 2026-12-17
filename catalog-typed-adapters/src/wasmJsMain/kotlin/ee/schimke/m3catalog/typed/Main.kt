@@ -35,7 +35,7 @@ fun main() {
     actions,
     capabilities =
       setOf(
-        ee.schimke.composeai.uibuilder.renderer.sdk.CATALOG_RUNTIME_CAPABILITY_HORIZONTAL_UNROLL
+        ee.schimke.composeai.uibuilder.renderer.sdk.CATALOG_RUNTIME_CAPABILITY_HORIZONTAL_UNROLL,
       ),
   ) { document, surface, session, inspection ->
     val density = Density(surface.density, LocalDensity.current.fontScale)
@@ -48,7 +48,7 @@ fun main() {
         colorScheme =
           if (document.environment["theme"]?.jsonPrimitive?.contentOrNull == "dark")
             darkColorScheme()
-          else lightColorScheme()
+          else lightColorScheme(),
       ) {
         Box(Modifier.requiredSize(surface.widthDp.dp, surface.heightDp.dp)) {
           CanvasDocumentHost(

@@ -231,7 +231,7 @@ class TypedM3Catalog(
 
   private fun projectionJson(adapter: TypedComponentAdapter<*>) =
     ExportProjectionJson.encode(
-      requireNotNull(adapter.projection) { "${adapter.id}: no projection" }
+      requireNotNull(adapter.projection) { "${adapter.id}: no projection" },
     )
 
   companion object {

@@ -420,7 +420,7 @@ fun rawTypedM3CanvasAdapters(catalog: TypedM3Catalog) = canvasAdapterRegistry {
 
 @Composable
 private fun <P> TypedCanvasNodeScope<P>.optionalSlot(
-  slot: AdapterSlot<P>
+  slot: AdapterSlot<P>,
 ): (@Composable () -> Unit)? =
   if (canvas.itemCount(slot.name) == 0) null
   else {

@@ -43,7 +43,7 @@ fun CatalogImagePlaceholder(
   scaleBasis: Float = 188f,
 ) {
   BoxWithConstraints(
-    modifier.clip(shape).background(MaterialTheme.colorScheme.surfaceContainerHigh)
+    modifier.clip(shape).background(MaterialTheme.colorScheme.surfaceContainerHigh),
   ) {
     val scale = minOf(1f, maxWidth.value / scaleBasis, maxHeight.value / MOTIF_HEIGHT)
     val tint = MaterialTheme.colorScheme.outlineVariant
@@ -52,21 +52,21 @@ fun CatalogImagePlaceholder(
         .offset(y = (-36).dp * scale)
         .size(56.dp * scale)
         .clip(MaterialShapes.Triangle.toShape())
-        .background(tint)
+        .background(tint),
     )
     Box(
       Modifier.align(Alignment.Center)
         .offset(x = (-36).dp * scale, y = 28.dp * scale)
         .size(52.dp * scale)
         .clip(MaterialShapes.SoftBurst.toShape())
-        .background(tint)
+        .background(tint),
     )
     Box(
       Modifier.align(Alignment.Center)
         .offset(x = 34.dp * scale, y = 28.dp * scale)
         .size(52.dp * scale)
         .clip(MaterialShapes.Square.toShape())
-        .background(tint)
+        .background(tint),
     )
   }
 }

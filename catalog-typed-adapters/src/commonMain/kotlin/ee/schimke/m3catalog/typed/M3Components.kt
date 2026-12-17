@@ -136,7 +136,7 @@ fun M3Card(
         colors =
           CardDefaults.elevatedCardColors(
             containerColor =
-              materialColor(containerColor, MaterialTheme.colorScheme.surfaceContainerLow)
+              materialColor(containerColor, MaterialTheme.colorScheme.surfaceContainerLow),
           ),
         elevation =
           if (elevationDp < 0f) CardDefaults.elevatedCardElevation()
@@ -150,7 +150,7 @@ fun M3Card(
         colors =
           CardDefaults.outlinedCardColors(
             containerColor =
-              materialColor(containerColor, MaterialTheme.colorScheme.surfaceContainer)
+              materialColor(containerColor, MaterialTheme.colorScheme.surfaceContainer),
           ),
         elevation =
           if (elevationDp < 0f) CardDefaults.outlinedCardElevation()
@@ -164,7 +164,7 @@ fun M3Card(
         colors =
           CardDefaults.cardColors(
             containerColor =
-              materialColor(containerColor, MaterialTheme.colorScheme.surfaceContainer)
+              materialColor(containerColor, MaterialTheme.colorScheme.surfaceContainer),
           ),
         elevation =
           if (elevationDp < 0f) CardDefaults.cardElevation()
@@ -362,7 +362,7 @@ fun M3HorizontalFloatingToolbar(
     colors =
       FloatingToolbarDefaults.standardFloatingToolbarColors(
         toolbarContainerColor =
-          materialColor(containerColor, MaterialTheme.colorScheme.primaryContainer)
+          materialColor(containerColor, MaterialTheme.colorScheme.primaryContainer),
       ),
   ) {
     content()
@@ -926,7 +926,7 @@ fun M3NavigationSuiteScaffold(
     val type =
       remember(width, height) {
         NavigationSuiteScaffoldDefaults.navigationSuiteType(
-          WindowAdaptiveInfo(WindowSizeClass.compute(width.value, height.value), Posture())
+          WindowAdaptiveInfo(WindowSizeClass.compute(width.value, height.value), Posture()),
         )
       }
     CompositionLocalProvider(LocalTypedNavigationSuiteType provides type) {

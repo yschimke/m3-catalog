@@ -34,7 +34,7 @@ class PublishedM3CatalogTest {
       )
     for (record in records.components.filter { it.symbol.jvmOwner.startsWith("ee.schimke.") }) {
       assertNull(
-        javaClass.classLoader.getResource(record.symbol.jvmOwner.replace('.', '/') + ".class")
+        javaClass.classLoader.getResource(record.symbol.jvmOwner.replace('.', '/') + ".class"),
       )
     }
     val result =
@@ -43,7 +43,7 @@ class PublishedM3CatalogTest {
           Files.readString(directory.resolve("ui-builder.json")),
           records,
           ExportCapabilitiesV1.Builder().build(),
-        )
+        ),
       )
     assertEquals(
       published.statusSemantics.components.filterValues { it.excluded.isNullOrBlank() }.keys +

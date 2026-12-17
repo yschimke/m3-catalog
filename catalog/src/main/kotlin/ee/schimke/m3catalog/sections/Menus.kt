@@ -80,7 +80,7 @@ fun DropdownMenuSticker() = Sticker {
       top = KitShadowGutter.Level3Top.dp,
       end = KitShadowGutter.Level3Side.dp,
       bottom = KitShadowGutter.Level3Bottom.dp,
-    )
+    ),
   ) {
     // A dropdown menu lives in its own platform window, so this composes the container rather
     // than capturing one, and every part of it comes from `MenuDefaults`: the baseline menu's 4dp

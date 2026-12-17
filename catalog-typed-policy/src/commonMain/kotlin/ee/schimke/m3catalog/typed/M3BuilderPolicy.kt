@@ -143,7 +143,7 @@ private fun policyPreviewSurfaces(): JsonElement = buildJsonObject {
       put(
         "reason",
         JsonPrimitive(
-          "The builder's canvas is Compose Multiplatform for Wasm and links its own Material 3, not this catalog's Android artifacts. For the components it has an adapter for the picture is close; where it has none it draws a placeholder. Layout, spacing and typography are near enough to design with and are not what ships."
+          "The builder's canvas is Compose Multiplatform for Wasm and links its own Material 3, not this catalog's Android artifacts. For the components it has an adapter for the picture is close; where it has none it draws a placeholder. Layout, spacing and typography are near enough to design with and are not what ships.",
         ),
       )
     },
@@ -156,7 +156,7 @@ private fun policyPreviewSurfaces(): JsonElement = buildJsonObject {
       put(
         "reason",
         JsonPrimitive(
-          "The generated Kotlin compiled against this module's own classpath and rendered by Skiko — the same Compose Multiplatform desktop lane that produces this catalog's stickers."
+          "The generated Kotlin compiled against this module's own classpath and rendered by Skiko — the same Compose Multiplatform desktop lane that produces this catalog's stickers.",
         ),
       )
     },
@@ -187,7 +187,7 @@ private fun policyColorTokens(): JsonElement = buildJsonObject {
         JsonPrimitive("onSurfaceVariant"),
         JsonPrimitive("outlineVariant"),
         JsonPrimitive("transparent"),
-      )
+      ),
     ),
   )
 }
@@ -241,7 +241,7 @@ private fun componentButton(): UiBuilderAuthoredComponent =
             ordered = true,
             roles = listOf("Leaf", "Container"),
             traits = listOf("AnyContent"),
-          )
+          ),
         )
       modifierCapabilities = standardModifiers
     }
@@ -290,7 +290,7 @@ private fun componentCard(): UiBuilderAuthoredComponent =
             ordered = true,
             roles = listOf("Container", "Leaf"),
             traits = listOf("AnyContent"),
-          )
+          ),
         )
       modifierCapabilities = cardModifiers
     }
@@ -342,7 +342,7 @@ private fun componentCenterAlignedTopAppBar(): UiBuilderAuthoredComponent =
             ordered = false,
             roles = listOf("Leaf"),
             traits = listOf("TextContent"),
-          )
+          ),
         )
       modifierCapabilities = wideModifiers
     }
@@ -599,7 +599,7 @@ private fun componentHorizontalFloatingToolbar(): UiBuilderAuthoredComponent =
             ordered = true,
             roles = listOf("Container", "Leaf"),
             traits = listOf("ToolbarItem"),
-          )
+          ),
         )
       modifierCapabilities = compactModifiers
     }
@@ -730,7 +730,7 @@ private fun componentIconButton(): UiBuilderAuthoredComponent =
             ordered = false,
             roles = listOf("Leaf"),
             traits = listOf("IconContent"),
-          )
+          ),
         )
       modifierCapabilities = compactModifiers
     }
@@ -752,7 +752,7 @@ private fun componentListItem(): UiBuilderAuthoredComponent =
             required = false,
             notes =
               "A 3dp bar down the leading edge, drawn behind the item. Empty draws none. A colour, written as {\"type\":\"color\",\"value\":\"#RRGGBB\"} or as {\"type\":\"colorToken\",\"value\":\"primary\"} naming one of statusSemantics.colorTokens. A string wrapper, or a role the canvas does not draw, is refused at commit.",
-          )
+          ),
         )
       slotCapabilities =
         listOf(
@@ -801,7 +801,7 @@ private fun componentPrimaryTabRow(): UiBuilderAuthoredComponent =
             required = true,
             notes =
               "An index, or a `state` read of a declared `int` variable — which is an object, and why `object` is one of the accepted types. It is the variable the tabs write.",
-          )
+          ),
         )
       slotCapabilities =
         listOf(
@@ -812,7 +812,7 @@ private fun componentPrimaryTabRow(): UiBuilderAuthoredComponent =
             ordered = true,
             roles = listOf("Container"),
             traits = listOf("TabItem"),
-          )
+          ),
         )
       modifierCapabilities = wideModifiers
     }
@@ -1155,7 +1155,7 @@ private fun componentSurface(): UiBuilderAuthoredComponent =
             ordered = true,
             roles = listOf("Scaffold", "Container", "Leaf"),
             traits = listOf("AnyContent"),
-          )
+          ),
         )
       modifierCapabilities =
         listOf(
@@ -1233,7 +1233,7 @@ private fun componentTab(): UiBuilderAuthoredComponent =
             required = true,
             notes =
               "A flag, or a `stateEquals` read of a declared state variable — the same shapes `m3/filter-chip` accepts, and for the same reason: a tab whose selection cannot be read from state is a tab that cannot be selected.",
-          )
+          ),
         )
       slotCapabilities =
         listOf(
@@ -1244,7 +1244,7 @@ private fun componentTab(): UiBuilderAuthoredComponent =
             ordered = false,
             roles = listOf("Leaf"),
             traits = listOf("TextContent"),
-          )
+          ),
         )
       modifierCapabilities = itemModifiers
     }
@@ -1576,7 +1576,7 @@ private fun componentNavigationSuiteItem(): UiBuilderAuthoredComponent =
             required = true,
             notes =
               "A flag, or a `stateEquals` read of a declared state variable — the shapes `m3/tab` accepts, for the same reason.",
-          )
+          ),
         )
       slotCapabilities =
         listOf(
@@ -1683,7 +1683,7 @@ private fun componentPrimaryScrollableTabRow(): UiBuilderAuthoredComponent =
             required = true,
             notes =
               "An index, or a `state` read of a declared `int` variable — the shapes `m3/primary-tab-row` accepts. It is the variable the tabs write.",
-          )
+          ),
         )
       slotCapabilities =
         listOf(
@@ -1694,7 +1694,7 @@ private fun componentPrimaryScrollableTabRow(): UiBuilderAuthoredComponent =
             ordered = true,
             roles = listOf("Container"),
             traits = listOf("TabItem"),
-          )
+          ),
         )
       modifierCapabilities = wideModifiers
     }
@@ -1804,7 +1804,7 @@ private fun builtinSnackbarHost(): UiBuilderBuiltin =
               put("acceptedTraits", JsonArray(listOf(JsonPrimitive("AnyContent"))))
               put("ordered", JsonPrimitive(false))
               put("max", JsonPrimitive(1))
-            }
+            },
         )
       modifierCapabilities = standardModifiers
       code =

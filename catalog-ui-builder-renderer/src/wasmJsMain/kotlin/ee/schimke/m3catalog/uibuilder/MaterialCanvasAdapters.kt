@@ -180,7 +180,7 @@ val materialCanvasAdapters = canvasAdapterRegistry {
       colors =
         FloatingToolbarDefaults.standardFloatingToolbarColors(
           toolbarContainerColor =
-            color("containerColor", MaterialTheme.colorScheme.primaryContainer)
+            color("containerColor", MaterialTheme.colorScheme.primaryContainer),
         ),
     ) {
       Slot("content")
@@ -222,7 +222,7 @@ val materialCanvasAdapters = canvasAdapterRegistry {
       val type =
         remember(width, height) {
           NavigationSuiteScaffoldDefaults.navigationSuiteType(
-            WindowAdaptiveInfo(WindowSizeClass.compute(width.value, height.value), Posture())
+            WindowAdaptiveInfo(WindowSizeClass.compute(width.value, height.value), Posture()),
           )
         }
       CompositionLocalProvider(LocalNavigationSuiteType provides type) {
@@ -416,7 +416,7 @@ private fun CanvasAdapterRegistry.Builder.card(id: String) {
           colors =
             CardDefaults.elevatedCardColors(
               containerColor =
-                color("containerColor", MaterialTheme.colorScheme.surfaceContainerLow)
+                color("containerColor", MaterialTheme.colorScheme.surfaceContainerLow),
             ),
           elevation =
             if (elevationDp < 0f) CardDefaults.elevatedCardElevation()
@@ -429,7 +429,7 @@ private fun CanvasAdapterRegistry.Builder.card(id: String) {
           modifier = modifier,
           colors =
             CardDefaults.outlinedCardColors(
-              containerColor = color("containerColor", MaterialTheme.colorScheme.surface)
+              containerColor = color("containerColor", MaterialTheme.colorScheme.surface),
             ),
           elevation =
             if (elevationDp < 0f) CardDefaults.outlinedCardElevation()
@@ -442,7 +442,7 @@ private fun CanvasAdapterRegistry.Builder.card(id: String) {
           modifier = modifier,
           colors =
             CardDefaults.cardColors(
-              containerColor = color("containerColor", MaterialTheme.colorScheme.surfaceContainer)
+              containerColor = color("containerColor", MaterialTheme.colorScheme.surfaceContainer),
             ),
           elevation =
             if (elevationDp < 0f) CardDefaults.cardElevation()

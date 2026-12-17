@@ -165,7 +165,7 @@ private fun insetRingRipple(): RippleConfiguration? {
       RippleConfiguration.Focus.InsetRing(
         outerStrokeColor = if (outer.isSpecified) outer else scheme.secondary,
         innerStrokeColor = if (inner.isSpecified) inner else scheme.onSecondary,
-      )
+      ),
   )
 }
 

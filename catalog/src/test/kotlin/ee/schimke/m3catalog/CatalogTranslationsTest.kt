@@ -205,7 +205,7 @@ class CatalogTranslationsTest {
 
   private val visibleLiteralPattern =
     Regex(
-      """(?:\b(?:Text|BasicText)\s*\(\s*(?:text\s*=\s*)?|\bcontentDescription\s*=\s*)"((?:\\.|[^"\\])*)""""
+      """(?:\b(?:Text|BasicText)\s*\(\s*(?:text\s*=\s*)?|\bcontentDescription\s*=\s*)"((?:\\.|[^"\\])*)"""",
     )
 
   @Test
