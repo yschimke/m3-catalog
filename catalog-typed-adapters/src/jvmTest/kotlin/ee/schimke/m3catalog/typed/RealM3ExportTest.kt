@@ -63,7 +63,7 @@ class RealM3ExportTest {
           },
           "docs/design/fixtures/ui-builder/compose-foundation-components-v1.json",
         )
-        .readText()
+        .readText(),
     )
 
   /**
@@ -185,7 +185,7 @@ class RealM3ExportTest {
                 is ScreenExportGate.Outcome.Emitted -> outcome.source
                 is ScreenExportGate.Outcome.Refused ->
                   outcome.reasons.joinToString("\n") { "// $it" }
-              }
+              },
             )
         }
       }

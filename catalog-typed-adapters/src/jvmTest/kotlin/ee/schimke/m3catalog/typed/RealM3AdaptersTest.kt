@@ -49,7 +49,7 @@ class RealM3AdaptersTest {
     // The card record is the plain overload; the clickable one is published beside it.
     assertTrue(records.getValue("Card").parameters.none { it.name == "onClick" })
     assertTrue(
-      records.getValue("Card").overloads.any { o -> o.parameters.any { it.name == "onClick" } }
+      records.getValue("Card").overloads.any { o -> o.parameters.any { it.name == "onClick" } },
     )
   }
 

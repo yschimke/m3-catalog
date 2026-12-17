@@ -177,7 +177,7 @@ class RealTextAdapter(record: ComponentRecord) :
           "softWrap" to from(softWrap, omitWhen = JsonPrimitive(true)),
           "overflow" to from(overflow),
         ),
-      )
+      ),
     )
     exportRefuses(alignment)
   }
@@ -233,9 +233,9 @@ class RealIconAdapter(record: ComponentRecord) :
             ExportProjection.ModifierLink(
               "androidx.compose.foundation.layout.size",
               listOf(from(sizeDp)),
-            )
+            ),
           ),
-      )
+      ),
     )
     exportRefuses(
       iconName,
@@ -356,7 +356,7 @@ class RealNavigationSuiteItemAdapter(record: ComponentRecord) :
           "enabled" to from(enabled, omitWhen = JsonPrimitive(true)),
         ),
         events = mapOf("click" to "onClick"),
-      )
+      ),
     )
   }
 }
@@ -390,7 +390,7 @@ class RealNavigationSuiteScaffoldAdapter(record: ComponentRecord) :
         record,
         mapOf("containerColor" to from(containerColor), "contentColor" to from(contentColor)),
         slots = mapOf("primaryAction" to "primaryActionContent"),
-      )
+      ),
     )
   }
 }

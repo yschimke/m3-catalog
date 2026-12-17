@@ -76,7 +76,7 @@ class FullM3RendererTest {
                     dispatchEvent = {},
                     updateState = { _, _ -> },
                     recordText = {},
-                  )
+                  ),
                 )
               }
             }

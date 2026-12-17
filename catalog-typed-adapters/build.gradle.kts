@@ -43,7 +43,7 @@ kotlin {
 
 kotlin.sourceSets.named("commonMain") {
   kotlin.srcDir(
-    rootProject.layout.projectDirectory.dir("catalog-typed-policy/src/commonMain/kotlin")
+    rootProject.layout.projectDirectory.dir("catalog-typed-policy/src/commonMain/kotlin"),
   )
 }
 
@@ -71,7 +71,7 @@ val generateTypedCatalog by
           recordsOutput.get().asFile.absolutePath,
           legacy.asFile.absolutePath,
         )
-      }
+      },
     )
   }
 
@@ -136,7 +136,7 @@ val wasmRendererDist by
           output.get().asFile.absolutePath,
           identity.get(),
         )
-      }
+      },
     )
   }
 

@@ -18,7 +18,7 @@ class TypedM3CatalogTest {
     typed.adapters.forEach { assertEquals(emptyList(), it.validateAgainst(it.component)) }
     val pair = typed.generate()
     assertTrue(
-      pair.catalog.diagnostics.all { it.code == UiBuilderCatalogs.Diagnostics.COMPONENT_EXCLUDED }
+      pair.catalog.diagnostics.all { it.code == UiBuilderCatalogs.Diagnostics.COMPONENT_EXCLUDED },
     )
     assertEquals(
       m3BuilderPolicy().components.keys,

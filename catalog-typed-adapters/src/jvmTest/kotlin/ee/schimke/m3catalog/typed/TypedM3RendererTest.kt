@@ -158,7 +158,7 @@ class TypedM3RendererTest {
           registry["m3/checkbox"]!!.invoke(scope("m3/checkbox", bound, "checkbox", events, updates))
           registry["m3/switch"]!!.invoke(scope("m3/switch", bound, "switch", events, updates))
           registry["m3/radio-button"]!!.invoke(
-            scope("m3/radio-button", JsonObject(emptyMap()), "radio", events, updates)
+            scope("m3/radio-button", JsonObject(emptyMap()), "radio", events, updates),
           )
         }
       }
