@@ -165,7 +165,7 @@ jobs:
     # time, so all four lanes move together. Pin a release tag (or a commit on main), never a PR head:
     # a head commit stops resolving once its branch is deleted and the run fails at startup.
     # DIAGNOSTIC trial: memory sampler in the shard render (agent/design-artifacts-memory-sampler).
-    uses: yschimke/compose-ai-tools/.github/workflows/design-artifacts-reusable.yml@0e6a9a4c8b4d0cb29dcb2fc816b077753d97f425
+    uses: yschimke/compose-ai-tools/.github/workflows/design-artifacts-reusable.yml@2daf890f42983323f588e0ab574e125ae0091946
     with:
       system: m3-catalog
       # Only main publishes. A dispatch from a branch (e.g. to trial a new reusable-workflow pin)
