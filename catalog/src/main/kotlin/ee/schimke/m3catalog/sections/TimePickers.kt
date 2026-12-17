@@ -125,7 +125,7 @@ private fun TimePickerFrame(
           // `TimePickerDialog`, where the toggle sits outside the button row. Restoring the
           // colour here is the host's imposition being undone, not a tint picked by hand.
           CompositionLocalProvider(
-            LocalContentColor provides MaterialTheme.colorScheme.onSurfaceVariant
+            LocalContentColor provides MaterialTheme.colorScheme.onSurfaceVariant,
           ) {
             TimePickerDialogDefaults.DisplayModeToggle(
               onDisplayModeChange = onSwitch,
@@ -305,7 +305,7 @@ fun TimePickerSticker() = Sticker { TimePickerDialogFrameGenerated(seedInput = f
       FocusDirection.Next,
       FocusDirection.Next,
       FocusDirection.Next,
-    ]
+    ],
 )
 @Composable
 fun TimeInputSticker() = Sticker {

@@ -183,7 +183,7 @@ private fun paneSizing(width: Dp, directive: PaneScaffoldDirective): PaneExpansi
             (width - directive.horizontalPartitionSpacerSize - fixedWidth)
               .coerceAtLeast(0.dp)
               .roundToPx()
-          }
+          },
         )
       else -> state.clear()
     }
@@ -251,7 +251,7 @@ fun ListDetailPaneScaffoldSticker(twoPanesOnMedium: Boolean = false) =
   AdaptiveSticker { info, width ->
     val navigator =
       rememberListDetailPaneScaffoldNavigator<Int>(
-        scaffoldDirective = paneDirective(info, twoPanesOnMedium)
+        scaffoldDirective = paneDirective(info, twoPanesOnMedium),
       )
     val scope = rememberCoroutineScope()
     var selected by selectable(0)
@@ -306,7 +306,7 @@ fun SupportingPaneScaffoldSticker(twoPanesOnMedium: Boolean = false) =
   AdaptiveSticker { info, width ->
     val navigator =
       rememberSupportingPaneScaffoldNavigator<Unit>(
-        scaffoldDirective = paneDirective(info, twoPanesOnMedium)
+        scaffoldDirective = paneDirective(info, twoPanesOnMedium),
       )
     val scope = rememberCoroutineScope()
     val more = counted(stringResource(Res.string.action_more))

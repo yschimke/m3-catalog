@@ -105,7 +105,7 @@ private fun NavIcon(nav: Boolean): (@Composable () -> Unit)? {
 
 @Composable
 private fun Actions(
-  count: Int
+  count: Int,
 ): @Composable androidx.compose.foundation.layout.RowScope.() -> Unit {
   val more = counted(stringResource(Res.string.action_more))
   val search = counted(stringResource(Res.string.action_search))
@@ -169,7 +169,7 @@ fun CenterTopAppBar(nav: Boolean = true, actions: Int = 1) = Sticker {
     },
     colors =
       TopAppBarDefaults.topAppBarColors(
-        containerColor = androidx.compose.ui.graphics.Color.Transparent
+        containerColor = androidx.compose.ui.graphics.Color.Transparent,
       ),
     modifier = Modifier.width(W.dp).height(64.dp),
   )
@@ -191,7 +191,7 @@ fun MediumTopAppBarSticker(nav: Boolean = true, actions: Int = 1) = Sticker {
     actions = Actions(actions),
     colors =
       TopAppBarDefaults.topAppBarColors(
-        containerColor = androidx.compose.ui.graphics.Color.Transparent
+        containerColor = androidx.compose.ui.graphics.Color.Transparent,
       ),
     modifier = Modifier.width(W.dp).height(112.dp),
   )
@@ -213,7 +213,7 @@ fun LargeTopAppBarSticker(nav: Boolean = true, actions: Int = 1) = Sticker {
     actions = Actions(actions),
     colors =
       TopAppBarDefaults.topAppBarColors(
-        containerColor = androidx.compose.ui.graphics.Color.Transparent
+        containerColor = androidx.compose.ui.graphics.Color.Transparent,
       ),
     modifier = Modifier.width(W.dp).height(120.dp),
   )

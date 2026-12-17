@@ -37,7 +37,7 @@ private val PlaceholderArtwork =
       1.0f to Color(0xFFE0669B),
       start = Offset.Zero,
       end = Offset(ARTWORK_INTRINSIC, ARTWORK_INTRINSIC),
-    )
+    ),
   )
 
 // The one `@BuilderComponent` in this module, and it declares nothing: it keeps `Sticker` — this

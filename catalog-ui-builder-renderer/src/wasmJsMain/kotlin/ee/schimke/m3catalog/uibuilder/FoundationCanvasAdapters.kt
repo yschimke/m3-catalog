@@ -324,7 +324,7 @@ private fun ColumnScope.columnChildModifier(node: UiBuilderNode): Modifier {
               "centerHorizontally" -> Alignment.CenterHorizontally
               "end" -> Alignment.End
               else -> Alignment.Start
-            }
+            },
           )
       is UiBuilderModifierPlan.Weight -> result = result.weight(plan.weight, plan.fill ?: true)
       else -> Unit
@@ -344,7 +344,7 @@ private fun RowScope.rowChildModifier(node: UiBuilderNode): Modifier {
               "top" -> Alignment.Top
               "bottom" -> Alignment.Bottom
               else -> Alignment.CenterVertically
-            }
+            },
           )
       is UiBuilderModifierPlan.Weight -> result = result.weight(plan.weight, plan.fill ?: true)
       else -> Unit

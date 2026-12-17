@@ -65,7 +65,7 @@ internal fun AdaptiveSupportingPaneScaffold(
     node.dimension(if (listDetail) "listPanePreferredWidthDp" else "mainPanePreferredWidthDp")
   val supportingWidth =
     node.dimension(
-      if (listDetail) "detailPanePreferredWidthDp" else "supportingPanePreferredWidthDp"
+      if (listDetail) "detailPanePreferredWidthDp" else "supportingPanePreferredWidthDp",
     )
   val paneSpacing =
     node.dimension("paneSpacingDp")
@@ -92,12 +92,12 @@ internal fun AdaptiveSupportingPaneScaffold(
         "fixedStart" ->
           PaneExpansionAnchor.Offset.fromStart(
             node.float("fixedPaneWidthDp", 360f).coerceAtLeast(0f).dp +
-              directive.horizontalPartitionSpacerSize / 2
+              directive.horizontalPartitionSpacerSize / 2,
           )
         "fixedEnd" ->
           PaneExpansionAnchor.Offset.fromEnd(
             node.float("fixedPaneWidthDp", 360f).coerceAtLeast(0f).dp +
-              directive.horizontalPartitionSpacerSize / 2
+              directive.horizontalPartitionSpacerSize / 2,
           )
         "split" ->
           PaneExpansionAnchor.Proportion(node.float("splitFraction", .5f).coerceIn(.1f, .9f))
@@ -153,7 +153,7 @@ internal fun AdaptiveSupportingPaneScaffold(
               {
                 content(
                   preferredPaneWidth(Modifier, node.dimension("extraPanePreferredWidthDp"))
-                    .fillMaxSize()
+                    .fillMaxSize(),
                 )
               }
             },
@@ -230,7 +230,8 @@ private fun UnfoldedSupportingPaneScaffold(
     if (supportingVisible) supportingPane(Modifier.weight(supportWidth).fillMaxSize())
     if (extraPane != null && (mainVisible || supportingVisible)) Spacer(Modifier.width(spacing.dp))
     extraPane?.invoke(
-      Modifier.weight(node.float("extraPanePreferredWidthDp", 360f).coerceAtLeast(1f)).fillMaxSize()
+      Modifier.weight(node.float("extraPanePreferredWidthDp", 360f).coerceAtLeast(1f))
+        .fillMaxSize(),
     )
     if (!mainVisible && !supportingVisible) Box(Modifier.fillMaxSize())
   }

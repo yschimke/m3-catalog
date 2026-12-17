@@ -145,7 +145,7 @@ fun DateRangePickerSticker() = Sticker {
       FocusDirection.Next,
       FocusDirection.Next,
       FocusDirection.Next,
-    ]
+    ],
 )
 @Composable
 fun DatePickerModalSticker() = Sticker {

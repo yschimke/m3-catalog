@@ -62,7 +62,7 @@ class ToggleButtonShapeAxisTest {
   private fun shapesWith(shape: CatalogShape, size: CatalogSize): ToggleButtonShapes {
     var resolved: ToggleButtonShapes? = null
     CompositionLocalProvider(
-      LocalPreviewOverrideHost provides SeededHost(mapOf("shape" to shape.knob))
+      LocalPreviewOverrideHost provides SeededHost(mapOf("shape" to shape.knob)),
     ) {
       resolved = catalogToggleButtonShapes(size)
     }

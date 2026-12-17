@@ -149,7 +149,7 @@ private fun FigmaList() {
               catalogText(
                 "supportingText",
                 stringResource(
-                  if (index == 3) Res.string.list_supporting_long else Res.string.list_supporting
+                  if (index == 3) Res.string.list_supporting_long else Res.string.list_supporting,
                 ),
                 index,
               ),
@@ -249,7 +249,7 @@ fun ListItemSticker() = Sticker {
       catalogText(
         "supportingText",
         stringResource(
-          if (lines >= 3) Res.string.list_supporting_long else Res.string.list_supporting
+          if (lines >= 3) Res.string.list_supporting_long else Res.string.list_supporting,
         ),
       )
     else ""
